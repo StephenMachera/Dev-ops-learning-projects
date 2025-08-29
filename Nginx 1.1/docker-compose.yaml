@@ -1,0 +1,22 @@
+services:
+  web1:
+    image: my-application:1.0
+    container_name: app_1
+    environment:
+      - APP_NAME=app_1
+    ports:
+      - "3001:3000"
+  web2:
+    image: my-application:1.0
+    container_name: app_2
+    environment:
+      - APP_NAME=app_2
+    ports:
+      - "3002:3000"
+  web3:
+    image: my-application:1.0
+    container_name: app_3
+    environment:
+      - APP_NAME=app_3
+    ports:
+      - "3003:3000"
